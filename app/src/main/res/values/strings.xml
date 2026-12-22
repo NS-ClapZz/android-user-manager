@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Авторизация</string>
+    <string name="google_web_client_id">ЗДЕСЬ_GOOGLE_WEB_CLIENT_ID</string>
+</resources>
